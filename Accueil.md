@@ -20,6 +20,6 @@ Vous incarnez un survivant coincé à 1 000 mètres de profondeur. Votre objec
 
 ## Liens utiles
 
-- [Dépôt GitLab](https://git.esiee.fr/kazazyaa/abyssale-6)
-- [README principal](/README.md)
-- [CONTRIBUTING.md](/CONTRIBUTING.md)
+- [Dépôt GitHab](https://github.com/kazazyanalexander/Abyssale-6)
+- [README principal](/kazazyanalexander/Abyssale-6/README.md)
+- [CONTRIBUTING.md](/kazazyanalexander/Abyssale-6/CONTRIBUTING.md)
