@@ -14,9 +14,9 @@ Vous incarnez un survivant coincé à 1 000 mètres de profondeur. Votre objec
 - [[Salles]] : carte détaillée et conditions d’accès.
 - [[Puzzle du réacteur|Puzzle%20du%20r%C3%A9acteur]] : comment gagner la partie.
 - [[Sauvegarde et chargement|Sauvegarde%20et%20chargement]] : sauvegarder/reprendre une partie en XML.
-- [[Mode test|Mode%20test]] : outils pour développeurs et scripts de test.
-- [[Easter egg|Easter%20egg]] : le secret de la torche.
-- [[Développement|D%C3%A9veloppement]] : architecture du code, compilation, contribution.
+- [[Mode test|Mode test]] : outils pour développeurs et scripts de test.
+- [[Easter egg|Easter egg]] : le secret de la torche.
+- [[Développement|Développement]] : architecture du code, compilation, contribution.
 
 ## Liens utiles
 
