@@ -40,4 +40,4 @@ Rétablir le courant dans la salle du réacteur. Pour cela, vous devez :
 - **Gestion du poids** : le cookie magique augmente votre capacité de transport ( +13 kg). Ne le mangez pas trop tôt si vous êtes chargé.
 - **Beamer** : chargez-le dans une salle stratégique (ex. carrefour) pour revenir rapidement après une exploration.
 - **Dialogues** : parlez aux PNJ ; certains vous donnent des indices ou acceptent des échanges.
-- **Torche** : conservez-la pour l’easter egg (voir [[Easter egg|Easter%20egg]]).
+- **Torche** : conservez-la pour l’easter egg (voir [[Easter egg|Easter egg]]).
