@@ -9,7 +9,7 @@
 | Échantillon génétique | Échangé contre la combinaison. |
 | Bouteille d’oxygène | Échangée contre le cookie magique. |
 | Trousse de secours | Donnée par l’infirmière → échangée contre la carte rouge. |
-| Torche | Éclaire ; déclenche l’[[Easter egg\|Easter%20egg]] dans la salle d’observation si batterie ≥ 15 %. |
+| Torche | Éclaire ; déclenche l’[[Easter egg\|Easter egg]] dans la salle d’observation si batterie ≥ 15 %. |
 | Cookie magique | Augmente la capacité de transport de +13 kg (à manger). |
 | Téléporteur (Beamer) | Mémorise une pièce (`charge`) et y retourne (`fire`). |
 
